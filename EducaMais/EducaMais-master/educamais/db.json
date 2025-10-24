@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "840f",
+      "nome": "Victor Goes",
+      "matricula": "256341",
+      "cpf": "88521457832",
+      "email": "a@a",
+      "senha": "1234"
+    },
+    {
+      "id": "f011",
+      "nome": "teste",
+      "matricula": "123",
+      "cpf": "123",
+      "email": "123",
+      "senha": "1231"
+    },
+    {
+      "id": "496e",
+      "nome": "marco",
+      "matricula": "1234124",
+      "cpf": "123141421",
+      "email": "marco",
+      "senha": "1234"
+    },
+    {
+      "id": "d44f",
+      "nome": "1231",
+      "matricula": "1231",
+      "cpf": "13123",
+      "email": "123",
+      "senha": "123"
+    },
+    {
+      "id": "b060",
+      "matricula": "12",
+      "cpf": "12312312333",
+      "nome": "12",
+      "email": "12",
+      "senha": "122312"
+    },
+    {
+      "id": "297c",
+      "matricula": "222444",
+      "cpf": "52276991860",
+      "nome": "nicolas",
+      "email": "nicolas",
+      "senha": "teste1"
+    },
+    {
+      "id": "dede",
+      "matricula": "222444",
+      "cpf": "52276991860",
+      "nome": "nicolas",
+      "email": "nicolas",
+      "senha": "teste1"
+    },
+    {
+      "id": "8449",
+      "matricula": "234234",
+      "cpf": "24343434342",
+      "nome": "234",
+      "email": "234",
+      "senha": "234234"
+    }
+  ]
+}
